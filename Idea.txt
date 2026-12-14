@@ -1,0 +1,22 @@
+BusPass | Self-service tickets for BMTC buses
+iQOO Builders Cup · Team discussion draft
+
+Passengers who can buy their own tickets do so. The conductor checks only the trips that need attention and helps anyone who wants a paper ticket.
+
+RED — Just boarded
+An iQOO phone runs the AI locally. Its camera stands in for bus CCTV in the demo. Each boarding passenger gets a temporary trip ID and a red box. No facial recognition.
+
+GREEN — Two ways to get a ticket
+• Self-service: Choose boarding and destination stops in the app, pay online and get a QR ticket. Scan it at a reader mounted on a pole near the entrance. The system uses the scan time and location to match the ticket to the rider at the reader.
+• Assisted: No smartphone, no signal or need help? Pay the conductor in cash and get a paper ticket. The AI matches the handover to the ticket machine’s issue time and destination.
+
+A confirmed match turns the box green. If two people scan close together, the conductor can confirm the match manually.
+
+RED AGAIN — Check the stop
+GPS follows the route. Tracking ends when the rider exits. If they’re still aboard after their stop, the app prompts a check, not a penalty.
+
+CONDUCTOR VIEW
+A private phone screen can show only red cases and where they are on the bus. That means fewer repeat checks and more time to help riders.
+
+RUSH-HOUR TEST
+Can people scan without blocking the door? Try crowded boarding, group tickets, patchy networks and GPS drift. Simulate ticket-machine data until BMTC access is confirmed.

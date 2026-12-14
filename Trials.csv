@@ -1,0 +1,1 @@
+run,scenario,mode,phone,model,camera_angle,actual_entries,correct_entries,actual_exits,correct_exits,reappearances,correct_recoveries,id_swaps,expected_links,auto_links,correct_auto_links,transactions,assisted_transactions,valid_trips,wrongly_flagged_trips,repeat_checks,staff_taps,boarding_seconds,frames,elapsed_seconds,battery_drop_pct,heat_notes,anonymous_notes
